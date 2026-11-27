@@ -11,9 +11,9 @@ The project consists of five parts + a report:
  6. Machine_Learning_Exam.pdf: report.
 
 For each NN several files are generated to evaluate the models and their performance: 
-- frames_*.npy: numpy files containing numerical data of a rollout.
-- *.mp4/*.gif: video of the rollout.
-- predictions_*.npy: y_pred of the test set.
+- `frames_*.npy`: numpy files containing numerical data of a rollout.
+- `*.mp4`/`*.gif`: video of the rollout.
+- `predictions_*.npy`: y_pred of the test set.
 
 # Remarks
 
